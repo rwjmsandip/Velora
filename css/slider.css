@@ -1,0 +1,111 @@
+
+/* =========================
+   HERO SLIDER
+========================= */
+
+.hero-slider {
+    width: 100%;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+    background: #fff5df;
+}
+
+/* Slider Image Wrapper */
+
+.slider-image-wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+/* Slider Image */
+
+.slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.4s ease;
+}
+
+
+/* =========================
+   SLIDER NAVIGATION BUTTONS
+========================= */
+
+.slider-button {
+    width: 45px;
+    height: 45px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: #171717;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+/* Previous Button */
+
+.slider-prev {
+    left: 30px;
+}
+
+/* Next Button */
+
+.slider-next {
+    right: 30px;
+}
+
+/* Button Hover */
+
+.slider-button:hover {
+    background: #ffb900;
+    color: #ffffff;
+    transform: translateY(-50%) scale(1.08);
+}
+
+
+/* =========================
+   SLIDER DOTS
+========================= */
+
+.slider-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slider-dot {
+    width: 10px;
+    height: 10px;
+
+    background: #d5d5d5;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.slider-dot.active {
+    width: 25px;
+    border-radius: 20px;
+    background: #ffb900;
+}

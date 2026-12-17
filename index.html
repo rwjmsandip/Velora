@@ -1,35 +1,65 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Velora</title>
-    <link rel="stylesheet" href="./css/header.css">
-    <link rel="stylesheet" href="./css/style.css">
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="header-container">
 
-        <!-- Website Logo -->
-        <a href="./index.html" class="header-logo">
-          <img src="./images/logo.png" alt="Velora Logo" />
-        </a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velora</title>
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/slider.css">
+</head>
 
-        <!-- Navigation -->
-        <nav class="main-navigation">
-          <a href="./pages/about.html" class="nav-link">About Us</a>
-          <a href="./pages/products.html" class="nav-link">Products</a>
-          <a href="./pages/contact.html" class="nav-link">Contact</a>
-          <a href="./pages/cart.html" class="nav-link">Cart</a>
-          <a href="./pages/login.html" class="nav-link login-link">Login</a>
-          
-        </nav>
-      </div>
-    </header>
+<body>
+  <header class="site-header">
+    <div class="header-container">
 
-    <script type="module" src="./js/index.js"></script>
-  </body>
+      <!-- Website Logo -->
+      <a href="./index.html" class="header-logo">
+        <img src="./images/logo.png" alt="Velora Logo" />
+      </a>
+
+      <!-- Navigation -->
+      <nav class="main-navigation">
+        <a href="./pages/about.html" class="nav-link">About Us</a>
+        <a href="./pages/products.html" class="nav-link">Products</a>
+        <a href="./pages/contact.html" class="nav-link">Contact</a>
+        <a href="./pages/cart.html" class="nav-link">Cart</a>
+        <a href="./pages/login.html" class="nav-link login-link">Login</a>
+
+      </nav>
+    </div>
+  </header>
+
+
+  <section class="hero-slider" id="slider">
+
+    <!-- Slider Image -->
+    <div class="slider-image-wrapper">
+      <img src="" alt="Eco Mart Shopping Banner" class="slider-image" id="img">
+    </div>
+
+    <!-- Previous Button -->
+    <button class="slider-button slider-prev" id="prev" onclick="prev()">
+      &#10094;
+    </button>
+
+    <!-- Next Button -->
+    <button class="slider-button slider-next" id="next" onclick="next()">
+      &#10095;
+    </button>
+
+    <!-- Slider Dots -->
+    <div class="slider-dots">
+      <span class="slider-dot active"></span>
+      <span class="slider-dot"></span>
+      <span class="slider-dot"></span>
+    </div>
+
+  </section>
+
+
+  <script type="module" src="./js/index.js"></script>
+</body>
+
 </html>
- 
- 
