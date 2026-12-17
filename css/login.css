@@ -155,4 +155,19 @@ body {
 .register-anchor:hover {
     text-decoration: underline;
 }
+
+.back-home {
+    text-align: center;
+    margin-top: 15px;
+}
+.back-home a {
+    color: #5746c8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.back-home a:hover{
+    text-decoration: underline;
+}
  
