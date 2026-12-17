@@ -1,0 +1,88 @@
+
+/* Header */
+.site-header {
+  width: 100%;
+  background: #ffffff;
+  padding: 12px 6%;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Header Container */
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Logo */
+.header-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.header-logo img {
+  width: 180px;
+  height: 65px;
+  object-fit: contain;
+}
+
+/* Navigation */
+.main-navigation {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #171329;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #7900d9;
+}
+
+/* Navigation Hover Effect */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 2px;
+  background: #f59e0b;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Login Button */
+.login-link {
+  background: linear-gradient(135deg, #7900d9, #4b0082);
+  color: #ffffff;
+  padding: 11px 25px;
+  border-radius: 8px;
+}
+
+.login-link:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #f59e0b, #ea580c);
+}
+
+.login-link::after {
+  display: none;
+}
+ 
