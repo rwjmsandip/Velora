@@ -1,11 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>registration</title>
+    <link rel="stylesheet" href="../css/registration.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-    
+
+    <section class="registration-section">
+        <div class="registration-container">
+
+            <h1 class="registration-title">Create Your Account</h1>
+
+            <form class="registration-form" id="registrationForm">
+
+                <div class="form-group">
+                    <label class="form-label" for="userId">ID</label>
+                    <input class="form-input" type="text" id="userId" name="userId" placeholder="Enter your ID...">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="userName">Name</label>
+                    <input class="form-input" type="text" id="userName" name="userName"
+                        placeholder="Enter your name...">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="mobile">Mobile Number</label>
+                    <input class="form-input" type="tel" id="mobile" name="mobile"
+                        placeholder="Enter your mobile number...">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="email">Email Address</label>
+                    <input class="form-input" type="email" id="email" name="email" placeholder="Enter your email...">
+                </div>
+
+                <div class="form-submit">
+                    <button class="registration-button" type="submit">
+                        Register
+                    </button>
+                </div>
+
+                <div class="login-link">
+                    <p>
+                        Already have an account?
+                        <a class="login-anchor" href="./login.html">
+                            Login
+                        </a>
+                    </p>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
 </body>
+
 </html>

@@ -1,11 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>login</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-    
+
+    <section class="login-section">
+        <div class="login-container">
+
+            <h1 class="login-title">Welcome TO Velora</h1>
+
+            <form class="login-form" id="myform">
+
+                <div class="form-group">
+                    <label class="form-label" for="userName">Username</label>
+                    <input class="form-input" type="text" placeholder="Enter your username..." id="userName"
+                        name="userName">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="Password">Password</label>
+                    <input class="form-input" type="password" placeholder="Enter your password..." id="Password"
+                        name="password">
+                </div>
+
+                <div class="form-options">
+                    <div class="remember-group">
+                        <div>
+                            <input class="remember-checkbox" type="checkbox" id="checkbox" name="rememberMe">
+                            <label class="remember-label" for="checkbox">
+                                Remember Me
+                            </label>
+                        </div>
+                        <div>
+                            <a href="">forgot password</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-submit">
+                    <button class="login-button" type="submit">
+                        Login
+                    </button>
+                </div>
+
+                <div class="register-link">
+                    <p>
+                        Don't have an account?
+                        <a class="register-anchor" href="./registration.html">
+                            Registration
+                        </a>
+                    </p>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
 </body>
+
 </html>
