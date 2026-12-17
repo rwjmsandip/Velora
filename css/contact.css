@@ -1,0 +1,125 @@
+
+/* Contact Section */
+.contact-section {
+    width: 100%;
+    min-height: 600px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background: #f8f9fc;
+}
+
+/* Contact Image */
+.contact-image-wrapper {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Contact Form Wrapper */
+.contact-form-wrapper {
+    width: 50%;
+    max-width: 550px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Contact Header */
+.contact-header {
+    margin-bottom: 30px;
+}
+
+.contact-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #171717;
+    margin-bottom: 12px;
+}
+
+.contact-description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #777777;
+}
+
+/* Form Group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+/* Form Labels */
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+    text-transform: capitalize;
+}
+
+/* Form Inputs */
+.form-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    color: #222222;
+    background: #ffffff;
+    transition: 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-input::placeholder {
+    color: #aaaaaa;
+}
+
+.form-input:focus {
+    border-color: #222222;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Textarea */
+.form-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Button Wrapper */
+.form-button-wrapper {
+    margin-top: 10px;
+}
+
+/* Submit Button */
+.form-submit-button {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #171717;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.form-submit-button:hover {
+    background: #444444;
+    transform: translateY(-2px);
+}
