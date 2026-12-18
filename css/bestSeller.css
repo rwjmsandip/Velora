@@ -1,0 +1,22 @@
+/* Best Seller Section */
+.best-seller-section {
+    width: 100%;
+    padding: 40px 5%;
+}
+
+/* Section Heading */
+.best-seller-section h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* Best Seller Product Grid */
+#best_seller_items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    padding: 20px 0;
+}
+ 

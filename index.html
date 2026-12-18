@@ -1,65 +1,81 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velora</title>
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/slider.css" />
+    <link rel="stylesheet" href="./css/shop_category.css" />
+    <link rel="stylesheet" href="./css/product.css">
+    <link rel="stylesheet" href="./css/bestSeller.css">
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Velora</title>
-  <link rel="stylesheet" href="./css/header.css">
-  <link rel="stylesheet" href="./css/style.css">
-  <link rel="stylesheet" href="./css/slider.css">
-</head>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <!-- Website Logo -->
+        <a href="./index.html" class="header-logo">
+          <img src="./images/logo.png" alt="Velora Logo" />
+        </a>
 
-<body>
-  <header class="site-header">
-    <div class="header-container">
+        <!-- Navigation -->
+        <nav class="main-navigation">
+          <a href="./pages/about.html" class="nav-link">About Us</a>
+          <a href="./pages/products.html" class="nav-link">Products</a>
+          <a href="./pages/contact.html" class="nav-link">Contact</a>
+          <a href="./pages/cart.html" class="nav-link">Cart</a>
+          <a href="./pages/login.html" class="nav-link login-link">Login</a>
+        </nav>
+      </div>
+    </header>
 
-      <!-- Website Logo -->
-      <a href="./index.html" class="header-logo">
-        <img src="./images/logo.png" alt="Velora Logo" />
-      </a>
+    <section class="hero-slider" id="slider">
+      <!-- Slider Image -->
+      <div class="slider-image-wrapper">
+        <img
+          src=""
+          alt="Eco Mart Shopping Banner"
+          class="slider-image"
+          id="img"
+        />
+      </div>
 
-      <!-- Navigation -->
-      <nav class="main-navigation">
-        <a href="./pages/about.html" class="nav-link">About Us</a>
-        <a href="./pages/products.html" class="nav-link">Products</a>
-        <a href="./pages/contact.html" class="nav-link">Contact</a>
-        <a href="./pages/cart.html" class="nav-link">Cart</a>
-        <a href="./pages/login.html" class="nav-link login-link">Login</a>
+      <!-- Previous Button -->
+      <button class="slider-button slider-prev" id="prev" onclick="prev()">
+        &#10094;
+      </button>
 
-      </nav>
-    </div>
-  </header>
+      <!-- Next Button -->
+      <button class="slider-button slider-next" id="next" onclick="next()">
+        &#10095;
+      </button>
 
+      <!-- Slider Dots -->
+      <div class="slider-dots">
+        <span class="slider-dot active"></span>
+        <span class="slider-dot"></span>
+        <span class="slider-dot"></span>
+      </div>
+    </section>
 
-  <section class="hero-slider" id="slider">
+    <section class="category-section">
+      <div class="category-heading">
+        <h1>Shop by Category</h1>
+      </div>
 
-    <!-- Slider Image -->
-    <div class="slider-image-wrapper">
-      <img src="" alt="Eco Mart Shopping Banner" class="slider-image" id="img">
-    </div>
+      <div class="category-container" id="category_items"></div>
+    </section>
 
-    <!-- Previous Button -->
-    <button class="slider-button slider-prev" id="prev" onclick="prev()">
-      &#10094;
-    </button>
+    <section class="best-seller-section">
+      <div class="best-seller-heading">
+        <h1>Best Seller</h1>
+      </div>
 
-    <!-- Next Button -->
-    <button class="slider-button slider-next" id="next" onclick="next()">
-      &#10095;
-    </button>
+      <div id="best_seller_items"></div>
+    </section>
 
-    <!-- Slider Dots -->
-    <div class="slider-dots">
-      <span class="slider-dot active"></span>
-      <span class="slider-dot"></span>
-      <span class="slider-dot"></span>
-    </div>
-
-  </section>
-
-
-  <script type="module" src="./js/index.js"></script>
-</body>
-
+    <script type="module" src="./js/index.js"></script>
+  </body>
 </html>
