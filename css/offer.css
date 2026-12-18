@@ -1,0 +1,127 @@
+ 
+
+/* Offer Section */
+.offer-section {  
+    width: 90%;
+    min-height: 320px;
+    margin: 60px auto;
+    padding: 35px 45px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background: linear-gradient(120deg, #dbd2c6, #cdae7b);
+    border-radius: 22px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Offer Content */
+.offer-content {
+    flex: 1.2;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Discount */
+.offer-discount {
+    min-width: 140px;
+}
+
+.offer-discount h1 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.discount-number {
+    font-size: 58px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    color: #d97706;
+}
+
+.discount-label {
+    font-size: 21px;
+    font-weight: 800;
+    color: #222;
+}
+
+/* Offer Details */
+.offer-details {
+    flex: 1;
+}
+
+.offer-details h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.offer-details p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666;
+    max-width: 280px;
+    margin: 0;
+}
+
+/* Button */
+.offer-action {
+    flex-shrink: 0;
+}
+
+.offer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 22px;
+
+    background: #222;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.offer-btn:hover {
+    background: #d97706;
+    transform: translateY(-3px);
+}
+
+.offer-btn span {
+    font-size: 20px;
+}
+
+/* Image */
+.offer-image {
+    flex: 0.8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offer-image img {
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.offer-image img:hover {
+    transform: scale(1.08);
+}
+ 
