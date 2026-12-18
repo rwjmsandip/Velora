@@ -99,7 +99,7 @@ setInterval(() => next(), 2000);
                         $${product.price}
                     </h4>
 
-                    <button class="product-button">
+                    <button class="product-button" >
                         Add to Cart
                     </button>
                 </div>

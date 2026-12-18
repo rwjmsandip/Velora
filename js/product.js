@@ -4,9 +4,9 @@ function showProducts() {
     console.log(products);
 
     document.getElementById("container").innerHTML = `
-    ${products.map((product) => {
+    ${products.map((product ) => {
         return `
-        <div class="product-card">
+        <div class="product-card"  >
 
             <div class="product-image-wrapper">
                 <img 
@@ -39,7 +39,7 @@ function showProducts() {
                         $${product.price}
                     </h4>
 
-                    <button class="product-button">
+                    <button class="product-button" onclick="addToCart(${product.id})">
                         Add to Cart
                     </button>
                 </div>
@@ -54,5 +54,9 @@ function showProducts() {
 }
 
 showProducts()
+
+function addToCart(id){
+    alert(id)
+}
 
 
